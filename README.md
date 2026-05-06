@@ -1,0 +1,2 @@
+#portfolio
+This repository showcases my personal portfolio, highlighting my projects, technical skills, and development experience.It includes a collection of web and software projects built using technologies like ASP.NET, SQL Server, and modern frontend tools, demonstrating my ability to design and develop real-world applications. The portfolio reflects my problem-solving approach, creativity, and focus on building user-friendly and impactful solutions, while continuously learning and improving as a developer.
